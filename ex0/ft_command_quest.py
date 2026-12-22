@@ -12,8 +12,10 @@ def main() -> None:
         print("No arguments provided!")
     else:
         print("Arguments received:", len(sys.argv[1:]))
+        i = 1
         for arg in sys.argv[1:]:
-            print(f"Argument {len(sys.argv[1:])}:", arg)
+            print(f"Argument {i}:", arg)
+            i += 1
     print("Total arguments:", len(sys.argv))
 
 
